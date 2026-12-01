@@ -22,9 +22,12 @@ runs/
 outputs/
 lightning_logs/
 
-# 数据：原始数据不进仓库
-data/raw/
-data/processed/
+# 数据：原始数据不进仓库（MNIST 落在 data/MNIST/raw/）
+data/
+
+# 本地下载的 wheel 缓存
+wheels/
+.piptmp/
 
 # 编辑器 / 系统
 .vscode/
